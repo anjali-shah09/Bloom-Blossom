@@ -1,0 +1,287 @@
+
+/* BASIC STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fbeeee;
+    color: #9d3f62;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background: #ac4a6e;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 18px;
+}
+
+nav .logo {
+    color: white;
+    font-size: 23px;
+    margin-right: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ffdce8;
+    text-decoration: underline;
+}
+
+/* HOME SECTION */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 8%;
+    min-height: 70vh;
+    background: #fbe4e9;
+}
+
+.text,
+.photo {
+    flex: 1 1 300px;
+}
+
+h1 {
+    font-family: 'Kaushan Script', cursive;
+    font-weight: 400;
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.text p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+.button {
+    display: inline-block;
+    background: #ac4a6e;
+    color: white;
+    text-decoration: none;
+    padding: 14px 40px;
+    border-radius: 40px;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background: #82344f;
+}
+
+/* HOME IMAGE */
+.photo {
+    height: 420px;
+    border-radius: 20px;
+    background: #f3cfd6 url("https://loremflickr.com/900/700/roses,bouquet?lock=3") center/cover;
+}
+
+/* COMMON SECTIONS */
+section {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+section h2 {
+    font-family: 'Kaushan Script', cursive;
+    font-weight: 400;
+    font-size: 38px;
+    color: #ac4a6e;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: #777;
+}
+
+/* FLOWER GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* FLOWER CARDS */
+.card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.grid img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    background: #f3cfd6;
+}
+
+.card h3 {
+    color: #ac4a6e;
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: #666;
+    margin: 8px;
+}
+
+.card h4 {
+    color: #47845a;
+    margin-top: 12px;
+}
+
+/* ABOUT SECTION */
+.about {
+    background: #f5dce5;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    text-align: left;
+    max-width: 1100px;
+    margin: 30px auto 0;
+}
+
+.about-content img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-content h3 {
+    color: #ac4a6e;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+
+
+
+
+/* CONTACT FORM */
+#contact form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e8b5c9;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #ac4a6e;
+}
+
+form button {
+    background: #ac4a6e;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #82344f;
+}
+
+/* FOOTER */
+footer {
+    background: #ac4a6e;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff70;
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+
+    
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+
+    nav {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
